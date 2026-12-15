@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="52" viewBox="0 0 64 52">
+  <defs>
+    <linearGradient id="silk" x2="0" y2="1">
+      <stop stop-color="#c5ff64"/><stop offset=".43" stop-color="#92f342"/>
+      <stop offset=".77" stop-color="#64de34"/><stop offset="1" stop-color="#38be4d"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".22" y2="1">
+      <stop stop-color="#caff61"/><stop offset="1" stop-color="#81e333"/>
+    </linearGradient>
+  </defs>
+  <path fill="#188341" stroke="#106838" stroke-width="2.6" stroke-linejoin="round"
+    d="M4 21Q2 24 5 28L21 46Q25 51 30 47L59 18Q62 15 60 11L54 5Q51 2 47 5L26 25L15 15Q12 13 9 16Z"/>
+  <path fill="url(#silk)" stroke="#339b2c" stroke-width="1.9" stroke-linejoin="round"
+    d="M4 20Q2 23 5 26L22 43Q25 46 29 43L59 14Q62 11 59 8L54 4Q51 1 47 4L26 24L15 14Q12 12 9 15Z"/>
+  <path fill="url(#fold)" d="M5 21L10 16Q12 14 15 16L26 26L25 43Q24 43 22 41L5 25Q3 23 5 21Z"/>
+  <path fill="none" stroke="#eeffab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+    d="M7 21L11 17Q12 16 14 17L25 27Q26 28 28 26L49 6Q51 5 53 7L56 10"/>
+</svg>
