@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>색동 보따리</title>
+<link rel="icon" href="saekdong.png"><link rel="stylesheet" href="bundle.css">
+</head>
+<body><main>
+<header><a id="back" href="../?festival=1">‹</a><h1 id="name"></h1><button id="info" aria-label="Info">i</button></header>
+<section class="stage">
+<div class="moon"></div>
+<div class="couple"><img src="../outfits/05-girl.webp" alt=""><img src="../outfits/05-boy.webp" alt=""></div>
+<div class="design"><h2 id="dress"></h2><div id="progress" aria-live="polite"></div><div id="seam"></div></div>
+</section>
+<div class="tray"><div id="grid"></div></div>
+<footer>
+<div id="timer"></div>
+<button id="supply"><img src="saekdong.png" draggable="false" alt=""><span id="stock"></span></button>
+<button id="wear" hidden></button>
+<div class="sequence" id="recipe"></div>
+</footer>
+<nav><span id="preview"></span><a id="skip"></a><a id="language"></a></nav>
+<output id="toast" role="status"></output>
+</main>
+<dialog><button id="close" aria-label="Close">×</button><div id="details"></div></dialog>
+<script type="module" src="game.mjs"></script>
+</body></html>
