@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<defs>
+ <linearGradient id="tile" x2=".15" y2="1"><stop stop-color="#b2cddc"/><stop offset=".3" stop-color="#829bbd"/><stop offset=".82" stop-color="#475e87"/><stop offset="1" stop-color="#29395b"/></linearGradient>
+ <linearGradient id="wall" x2=".1" y2="1"><stop stop-color="#94503d"/><stop offset=".36" stop-color="#ffe3a7"/><stop offset="1" stop-color="#ffedc0"/></linearGradient>
+ <linearGradient id="pine"><stop stop-color="#a14e33"/><stop offset=".27" stop-color="#fcb46d"/><stop offset=".65" stop-color="#c87846"/><stop offset="1" stop-color="#813522"/></linearGradient>
+ <path id="post" d="M0 44h8l.7 35H-.7Z" fill="url(#pine)" stroke="#91432a" stroke-width="1.5"/>
+ <g id="half" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M48 19Q30 18 24 16Q17 35 4 37L6 45Q22 52 48 52" fill="url(#tile)" stroke="#344464" stroke-width="2.8"/>
+  <path d="M48 15Q30 15 23 12Q19 13 21 19Q30 22 48 22" fill="#475d82" stroke="#334766" stroke-width="2"/>
+  <path d="M47 16Q30 16 23 13" fill="none" stroke="#aac7dc" stroke-width="3"/>
+  <path d="M27 22Q20 35 12 38M32 23Q29 35 23 41M38 24L34 42M44 24L43 43" stroke="#35486b" stroke-width="3.8" fill="none"/>
+  <path d="M25 22Q18 33 10 36M30 23Q27 35 21 39M36 24L32 40M42 24L41 40" stroke="#accce0" stroke-width="2.4" fill="none"/>
+  <path d="M48 44Q21 44 5 37" fill="none" stroke="#303f61" stroke-width="9"/>
+  <path d="M48 42Q21 42 5 35" fill="none" stroke="#8199b8" stroke-width="3"/>
+  <path d="M48 49Q23 49 10 44" fill="none" stroke="#f6c183" stroke-width="2"/>
+  <g fill="#637da2" stroke="#324567" stroke-width="1.8"><circle cx="7" cy="40" r="4"/><circle cx="18" cy="43.5" r="4"/><circle cx="30" cy="45.5" r="4"/><circle cx="42" cy="46" r="4"/></g>
+ </g>
+</defs>
+<ellipse cx="48" cy="85" rx="39" ry="4" fill="#97552b" opacity=".18"/>
+<rect x="13" y="39" width="70" height="41" rx="5" fill="url(#wall)" stroke="#85422e" stroke-width="3"/>
+<path d="M15 54H81M15 72H81" stroke="#b66239" stroke-width="4"/>
+<rect x="10" y="76" width="76" height="8" rx="3" fill="#c98250" stroke="#884229" stroke-width="2.5"/>
+<path d="M12 78H84" stroke="#ffd594" stroke-width="3"/>
+<rect x="30" y="52" width="36" height="25" rx="2" fill="#fff7d8" stroke="#8c462c" stroke-width="4"/>
+<path d="M48 53V77" stroke="#a95a35" stroke-width="4"/>
+<path d="M38 54V74M58 54V74M31 61H65M31 68H65" fill="none" stroke="#df9358" stroke-width="2"/>
+<use href="#post" x="13"/><use href="#post" x="75"/>
+<rect x="25" y="80" width="46" height="7" rx="2.5" fill="#ecccc0" stroke="#975d44" stroke-width="2"/>
+<path d="M28 82H68" stroke="#fff5cd" stroke-width="3"/>
+<use href="#half"/><use href="#half" transform="translate(96) scale(-1 1)"/>
+<path d="M48 24V40" stroke="#869fbe" stroke-width="5"/>
+</svg>
