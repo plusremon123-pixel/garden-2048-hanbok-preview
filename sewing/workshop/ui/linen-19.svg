@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354 390" width="354" height="390" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cloth" x1="0" y1="0" x2=".22" y2="1">
+      <stop stop-color="#fffef8"/><stop offset=".55" stop-color="#fff9eb"/><stop offset="1" stop-color="#fcf1dc"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#efd1a8"/><stop offset=".9" stop-color="#e1bc90"/><stop offset="1" stop-color="#c18e60"/>
+    </linearGradient>
+    <linearGradient id="hem">
+      <stop stop-color="#a86945" stop-opacity=".48"/><stop offset=".1" stop-color="#ffefd8" stop-opacity=".4"/>
+      <stop offset=".34" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#744632" stop-opacity=".32"/>
+    </linearGradient>
+    <pattern id="linen" width="3" height="4" patternUnits="userSpaceOnUse">
+      <path d="M.5 0v4M2 0v2M0 1.5h3" stroke="#a16840" stroke-width=".48" opacity=".115"/>
+      <path d="M0 2.5h3M1 0v4" stroke="#fff" stroke-width=".65" opacity=".53"/>
+    </pattern>
+    <g id="silk">
+      <path fill="#ce8579" d="M20 25h10v94H13Q1 119 1 109V37Q1 25 20 25Z"/>
+      <path fill="#e9a59d" d="M23 26h6v26H2V38Q2 26 15 26Z"/>
+      <path fill="#f5d28e" d="M2 49h27v23H2Z"/>
+      <path fill="#92bfae" d="M2 72h27v23H2Z"/>
+      <path fill="#95a8ce" d="M2 95h27v23H14Q2 118 2 107Z"/>
+      <path fill="url(#hem)" d="M16 25h9v94H14Q1 119 1 107V38Q1 25 16 25Z"/>
+      <path d="M3 49h20M3 72h20M3 95h20" stroke="#70452a" stroke-opacity=".15"/>
+    </g>
+  </defs>
+  <use href="#silk"/><use href="#silk" transform="translate(354) scale(-1 1)"/>
+  <rect x="13" y="3" width="328" height="385" rx="27" fill="url(#edge)" stroke="#a5744d"/>
+  <rect x="13" y="1.5" width="328" height="381" rx="27" fill="#ffe9c9" stroke="#d5a472"/>
+  <rect x="16" y="4" width="322" height="374" rx="24" fill="url(#cloth)" stroke="#fffdf7" stroke-width="3"/>
+  <rect x="16" y="4" width="322" height="374" rx="24" fill="url(#linen)" opacity=".32"/>
+  <rect x="24" y="12" width="306" height="358" rx="18" fill="none" stroke="#d6b48e" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3.6 4.7"/>
+</svg>
