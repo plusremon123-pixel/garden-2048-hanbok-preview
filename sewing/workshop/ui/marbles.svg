@@ -1,0 +1,24 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <radialGradient id="teal" cx=".35" cy=".24" r=".8">
+      <stop stop-color="#e6fff4"/><stop offset=".3" stop-color="#55fee9"/><stop offset=".65" stop-color="#00a9a9"/><stop offset=".85" stop-color="#056b83"/><stop offset="1" stop-color="#47fff3"/>
+    </radialGradient>
+    <radialGradient id="rose" cx=".35" cy=".24" r=".8">
+      <stop stop-color="#fff8d0"/><stop offset=".32" stop-color="#ff878a"/><stop offset=".65" stop-color="#ef3654"/><stop offset=".85" stop-color="#a21950"/><stop offset="1" stop-color="#ff985e"/>
+    </radialGradient>
+    <radialGradient id="gold" cx=".35" cy=".24" r=".8">
+      <stop stop-color="#fffde6"/><stop offset=".3" stop-color="#ffe66d"/><stop offset=".65" stop-color="#ffa825"/><stop offset=".85" stop-color="#cf471f"/><stop offset="1" stop-color="#ffdc64"/>
+    </radialGradient>
+    <g id="shine">
+      <path d="M-39 7C-26 23 19-39 37-15C8-24 6 39-39 7" fill="#fffcdb" opacity=".66"/>
+      <path d="M-20 32Q13 13 28 23Q14 22-20 32" fill="#fff2ac" opacity=".63"/>
+      <ellipse cx="-15" cy="-20" rx="15" ry="8" transform="rotate(-33 -15 -20)" fill="white" opacity=".94"/>
+      <circle cx="4" cy="-28" r="4" fill="#fff"/><circle cx="21" cy="19" r="3" fill="#fff"/>
+    </g>
+    <path id="star" d="M0-19Q1-2 14 0Q1 2 0 19Q-2 2-14 0Q-2-2 0-19" fill="#fffbd4" stroke="#ffce60" stroke-width="1.5"/>
+  </defs>
+  <g transform="translate(59 74) rotate(30)"><circle r="43" fill="url(#gold)" stroke="#983330" stroke-width="3"/><use xlink:href="#shine"/></g>
+  <g transform="translate(130 74) rotate(-10)"><circle r="46" fill="url(#teal)" stroke="#075563" stroke-width="3"/><use xlink:href="#shine"/></g>
+  <g transform="translate(94 122) scale(1.18)"><circle r="43" fill="url(#rose)" stroke="#892847" stroke-width="3"/><use xlink:href="#shine"/></g>
+  <use xlink:href="#star" x="91" y="34"/><use xlink:href="#star" x="152" y="121"/><use xlink:href="#star" x="41" y="110"/>
+</svg>
