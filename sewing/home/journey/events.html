@@ -1,10 +1,18 @@
 <!doctype html>
-<html data-release="b114738143fa5974" data-stage-page="../../events.html" data-wardrobe="../wardrobe/" data-maru="../maru-906942dcb280.webp" data-stage-version="03afe16e65ec" lang="ko" data-edition="sewing" data-stage="../../">
+<html data-release="bcdb4e376d864fe3" data-stage-page="../../events.html" data-wardrobe="../wardrobe/" data-maru="../maru-906942dcb280.webp" data-stage-version="1f89b3fdcba8" lang="ko" data-edition="sewing" data-stage="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#96d9ef">
 <meta name="robots" content="noindex">
+<script>(()=>{const q=new URLSearchParams(location.search);
+    if(window!==window.top||q.get("opening")==="0"||
+       ["view","attendance","show","practice","sample","_update"].some(k=>q.has(k))||
+       performance.getEntriesByType("navigation")[0]?.type==="back_forward"||
+       (history.state?.journey?.screen&&history.state.journey.screen!=="home"))return;
+    const s=document.createElement("script");s.async=true;s.fetchPriority="high";s.src="./opening-2f641f3aa2a9.js";
+    s.dataset.config="./loading/config.json";document.head.append(s);
+  })()</script>
 <title>한복 공방</title>
 <link rel="manifest" href="../../app.webmanifest">
 <link rel="apple-touch-icon" sizes="192x192" href="../../hanbok-192.png">
@@ -13,12 +21,6 @@
 <meta name="apple-mobile-web-app-title" content="한복 공방">
 <script>(()=>{function B(){const l=document.documentElement.dataset.release,n=new URL(location.href);if(!l||window!==window.top||n.searchParams.has("practice")||n.searchParams.has("sample"))return;n.searchParams.get("_update")===l&&(n.searchParams.delete("_update"),history.replaceState(history.state,"",n));const A="serviceWorker"in navigator?navigator.serviceWorker.register("../../sewing-worker.js",{scope:"../../",updateViaCache:"none"}).catch(()=>{}):void 0;let u=!1,f=!1,y=performance.now();const i=new Set;function s(){y=performance.now()}window.addEventListener("pointerdown",e=>{i.add(e.pointerId),s()},!0);for(const e of["pointerup","pointercancel"])window.addEventListener(e,m=>{i.delete(m.pointerId),s()},!0);window.addEventListener("keydown",s,!0),window.addEventListener("popstate",s),window.addEventListener("blur",()=>i.clear());function w(){return document.hidden||!navigator.onLine||i.size||performance.now()-y<1800||document.querySelector("iframe,dialog[open],[role=alert],#atelier-opening")?!1:!!document.querySelector("main[data-update-safe=true],#root:empty")&&document.readyState!=="loading"}let L=0;function h(){clearTimeout(L),L=window.setTimeout(()=>{document.hidden||!navigator.onLine||(w()?a():h())},1e3)}async function a(){if(u||f||document.hidden||!navigator.onLine)return;u=!0;const e=new AbortController,m=setTimeout(()=>e.abort(),15e3),g={cache:"no-store",signal:e.signal};try{const E=await fetch("../../release.json?t="+Date.now(),g);if(!E.ok)return;const{version:r}=await E.json();if(typeof r!="string"||!/^[0-9a-f]{16}$/.test(r)||r===l||n.searchParams.get("_update")===r)return;if(!w())return h();const b=location.href,o=new URL(b);o.searchParams.set("_update",r);const k=await fetch(o,g);if(!k.ok)return;const p=await k.text();if(!p.includes('<html data-release="'+r+'"'))return;const v=p.match(/data-stage-version="([0-9a-f]{12})"/)?.[1];if(!v)return;async function S(t,I,T,_){const V=[t.match(/<script defer src="\.\/([\w-]+\.js)"/)?.[1],t.match(/<link rel="stylesheet" href="\.\/([\w-]+\.css)"/)?.[1]];await Promise.all(V.map(async(d,W)=>{const R=d?.match(/-([a-f0-9]{12})\./)?.[1];if(!d||!R||!d.startsWith((W?_:T)+"-"))throw Error("Missing bundle");const U=await fetch(new URL(d,I),{signal:e.signal});if(!U.ok)throw Error("Incomplete release");const j=await U.arrayBuffer();if(!j.byteLength)throw Error("Empty bundle");if(crypto.subtle){const q=new Uint8Array(await crypto.subtle.digest("SHA-256",j));if(Array.from(q.slice(0,6),x=>x.toString(16).padStart(2,"0")).join("")!==R)throw Error("Bundle revision mismatch")}}))}let c="";const P=new URL("../../events.html?v="+v,o);if(document.documentElement.dataset.stageVersion!==v){const t=await fetch(P,g);if(!t.ok||(c=await t.text(),!c))return}if(await Promise.all([S(p,o,"main","home"),c?S(c,P,"game","game"):void 0]),A?.then(t=>t?.update()).catch(()=>{}),!w()||location.href!==b)return h();f=!0,location.replace(o.href)}catch{}finally{clearTimeout(m),u=!1}}window.addEventListener("pageshow",()=>{f=!1,a()}),window.addEventListener("online",a),document.addEventListener("visibilitychange",()=>{document.hidden||a()}),window.setInterval(a,6e4)}B();})();</script>
 <link rel="icon" href="../../workshop/ui/hanok.svg">
-<script>(()=>{const q=new URLSearchParams(location.search);
-    if(!["1","play"].includes(q.get("opening"))||["view","attendance","show","practice"].some(k=>q.has(k))||
-       (history.state?.journey?.screen&&history.state.journey.screen!=="home"))return;
-    const s=document.createElement("script");s.async=true;s.src="./opening-2f641f3aa2a9.js";
-    s.dataset.config="./loading/config.json";document.head.append(s);
-  })()</script>
 <link rel="preload" as="image" href="../gyeonghoeru-spring-807ec715c797.webp">
 <link rel="preload" as="image" href="../menu-f9b29e1500e7.webp">
 <link rel="preload" as="font" href="../../fonts/Jua-Regular.woff2" type="font/woff2" crossorigin>
@@ -26,7 +28,7 @@
 <link rel="preload" as="image" href="../../workshop/hanji/praise-icon.webp">
 <link rel="preload" as="image" href="../../workshop/hanji/knot-icon.webp">
 <link rel="stylesheet" href="./home-34d6cb05681c.css">
-<script defer src="./main-fa20fb3d113d.js"></script>
+<script defer src="./main-742a7a0f5ecc.js"></script>
 </head>
 <body><div id="root"></div></body>
 </html>
