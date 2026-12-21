@@ -1,11 +1,17 @@
 <!doctype html>
-<html data-stage-page="../../events.html" data-wardrobe="../wardrobe/" data-maru="../maru-906942dcb280.webp" data-stage-version="80d85a83d6ad" lang="ko" data-edition="sewing" data-stage="../../">
+<html data-release="51367068833184ae" data-stage-page="../../events.html" data-wardrobe="../wardrobe/" data-maru="../maru-906942dcb280.webp" data-stage-version="6fbabc270293" lang="ko" data-edition="sewing" data-stage="../../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#96d9ef">
 <meta name="robots" content="noindex">
 <title>한복 공방</title>
+<link rel="manifest" href="../../app.webmanifest">
+<link rel="apple-touch-icon" sizes="192x192" href="../../hanbok-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한복 공방">
+<script>(()=>{function P(){const i=document.documentElement.dataset.release,t=new URL(location.href);if(!i||window!==window.top||t.searchParams.has("practice")||t.searchParams.has("sample"))return;t.searchParams.get("_update")===i&&(t.searchParams.delete("_update"),history.replaceState(history.state,"",t)),"serviceWorker"in navigator&&navigator.serviceWorker.register("../../sewing-worker.js",{scope:"../../",updateViaCache:"none"}).catch(()=>{});let s=!1,c=!1,w=performance.now();const r=new Set;function o(){w=performance.now()}window.addEventListener("pointerdown",e=>{r.add(e.pointerId),o()},!0);for(const e of["pointerup","pointercancel"])window.addEventListener(e,u=>{r.delete(u.pointerId),o()},!0);window.addEventListener("keydown",o,!0),window.addEventListener("popstate",o),window.addEventListener("blur",()=>r.clear());function d(){return document.hidden||!navigator.onLine||r.size||performance.now()-w<1800||document.querySelector("iframe,dialog[open],[role=alert],#atelier-opening")?!1:!!document.querySelector("main[data-update-safe=true],#root:empty")&&document.readyState!=="loading"}let h=0;function l(){clearTimeout(h),h=window.setTimeout(()=>{document.hidden||!navigator.onLine||(d()?a():l())},1e3)}async function a(){if(s||c||document.hidden||!navigator.onLine)return;s=!0;const e=new AbortController,u=setTimeout(()=>e.abort(),15e3),m={cache:"no-store",signal:e.signal};try{const p=await fetch("../../release.json?t="+Date.now(),m);if(!p.ok)return;const{version:n}=await p.json();if(typeof n!="string"||!/^[0-9a-f]{16}$/.test(n)||n===i||t.searchParams.get("_update")===n)return;if(!d())return l();const g=location.href,f=new URL(g);f.searchParams.set("_update",n);const v=await fetch(f,m);if(!v.ok)return;const y=await v.text();if(!y.includes('<html data-release="'+n+'"'))return;const L=y.match(/\.\/(?:main-[a-f0-9]{12}\.js|home-[a-f0-9]{12}\.css)/g);if(L?.length!==2)return;if(await Promise.all(L.map(async k=>{const E=await fetch(k,{signal:e.signal});if(!E.ok||!(await E.arrayBuffer()).byteLength)throw Error("Incomplete release")})),!d()||location.href!==g)return l();c=!0,location.replace(f.href)}catch{}finally{clearTimeout(u),s=!1}}window.addEventListener("pageshow",()=>{c=!1,a()}),window.addEventListener("online",a),document.addEventListener("visibilitychange",()=>{document.hidden||a()}),window.setInterval(a,6e4)}P();})();</script>
 <link rel="icon" href="../../workshop/ui/hanok.svg">
 <script>(()=>{const q=new URLSearchParams(location.search);
     if(!["1","play"].includes(q.get("opening"))||["view","attendance","show","practice"].some(k=>q.has(k))||
@@ -19,8 +25,8 @@
 <link rel="preload" as="image" href="../../workshop/hanji/silk-icon.webp">
 <link rel="preload" as="image" href="../../workshop/hanji/praise-icon.webp">
 <link rel="preload" as="image" href="../../workshop/hanji/knot-icon.webp">
-<link rel="stylesheet" href="./home-caca46c0ff79.css">
-<script defer src="./main-76680f98b41b.js"></script>
+<link rel="stylesheet" href="./home-bccc601226e0.css">
+<script defer src="./main-4a99c50c7b25.js"></script>
 </head>
 <body><div id="root"></div></body>
 </html>
