@@ -8,16 +8,16 @@
     #atelier-opening[data-layout=landscape] img{object-position:50% 13%}
     #atelier-opening .spring img.fit{object-fit:contain;object-position:center}
     #atelier-opening [role=progressbar]{position:absolute;box-sizing:border-box;
-      --center:calc(72% + 27cqw);--thick:clamp(14px,4.8cqw,26px);
+      --center:clamp(82%,calc(65% + 44cqw),91.4%);--thick:clamp(14px,4.8cqw,26px);
       top:86%;top:min(var(--center),calc(100% - env(safe-area-inset-bottom,0px) - var(--thick)));
       left:50%;width:72%;height:var(--thick);
       transform:translate(-50%,-50%);border-radius:100px;padding:calc(var(--thick)*.16);
       background:linear-gradient(#fff6c2,#f7bf65 50%,#ffdb89 78%,#fff4b9);
       box-shadow:0 0 0 1.5px #85431f,0 3px 0 1px #963f1766,0 5px 7px #82360952}
     #atelier-opening[data-layout=fold] [role=progressbar]{
-      width:min(66cqw,64cqh);--center:87.5%;--thick:clamp(15px,2.8cqh,27px)}
+      width:min(66cqw,64cqh);--center:90.5%;--thick:clamp(15px,2.8cqh,27px)}
     #atelier-opening[data-layout=landscape] [role=progressbar]{
-      width:min(48cqw,84cqh);--center:calc(87% + max(0px,(100cqw - 218.72cqh)*.16));
+      width:min(48cqw,84cqh);--center:calc(88% + max(0px,(100cqw - 240cqh)*.2));
       --thick:clamp(13px,4.3cqh,25px)}
     #atelier-opening .track{height:100%;overflow:hidden;border-radius:inherit;
       background:linear-gradient(#6a2a19,#a8582b);box-shadow:inset 0 1px 3px #512416}
