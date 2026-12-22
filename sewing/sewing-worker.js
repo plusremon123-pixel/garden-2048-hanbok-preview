@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#302321">
+<style>:root[data-edition="sewing"]{--sewing-window:#302321;background-color:var(--sewing-window)}</style>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="../../app.webmanifest">
 <link rel="icon" type="image/png" href="../../hanbok-192.png?v=a7cc42da8a0b">
@@ -19,9 +20,9 @@
        (history.state?.journey?.screen&&history.state.journey.screen!=="home"))return;
     (()=>{const g=document.documentElement.dataset.edition==="sewing",y=1e4,w=document.currentScript?.dataset.config,U=document.currentScript?.dataset.local,q=null,v=q?.imageUrl||new URL("./loading/poster.webp",document.baseURI).href,E=new AbortController,S=matchMedia("(max-aspect-ratio:3/5)"),I=matchMedia("(min-aspect-ratio:13/10)"),A=()=>S.matches?"phone":I.matches?"landscape":"fold";let x=matchMedia("(prefers-reduced-motion: reduce)").matches;if(g)try{x||=JSON.parse(localStorage.getItem("hanbok.sewing.mosi.trial.v1")||"{}").motion===!1}catch{}const a=document.createElement("div");a.id="atelier-opening",a.innerHTML=\`<style>
     #atelier-opening{position:fixed;inset:0;z-index:2147483646;overflow:hidden;
-      background:#96d9ef;touch-action:manipulation;user-select:none}
+      background:var(--sewing-window,#96d9ef);touch-action:manipulation;user-select:none}
     #atelier-opening .spring{position:relative;width:100%;height:100%;overflow:hidden;
-      container-type:size;background:#96d9ef}
+      container-type:size;background:inherit}
     #atelier-opening img{display:block;width:100%;height:100%;object-fit:cover;
       object-position:50% 37%;pointer-events:none}
     #atelier-opening[data-layout=landscape] img{object-position:50% 13%}
