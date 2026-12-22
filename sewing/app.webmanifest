@@ -8,6 +8,9 @@
   "description": "한복을 짓고 나만의 한옥 마당을 꾸며 보세요.",
   "start_url": "./home/journey/events.html",
   "scope": "./",
+  "display_override": [
+    "fullscreen"
+  ],
   "display": "fullscreen",
   "theme_color": "#302321",
   "background_color": "#96d9ef",

@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#302321">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="../../app.webmanifest">
+<link rel="icon" type="image/png" href="../../hanbok-192.png?v=a7cc42da8a0b">
+<link rel="apple-touch-icon" sizes="192x192" href="../../hanbok-192.png?v=a7cc42da8a0b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="\uD55C\uBCF5 \uACF5\uBC29">
 <meta name="robots" content="noindex">
 <script data-local='{"imageUrl":"poster.webp?v=3d905d7578c4","foldImageUrl":"fold.webp?v=fa2917cb06f1","landscapeImageUrl":"landscape.webp?v=d80e825a9d9f"}' data-config="./loading/config.json">(()=>{const q=new URLSearchParams(location.search);
     if(window!==window.top||q.get("opening")==="0"||
@@ -47,10 +53,4 @@
 
   })()<\/script>
 <title>\uD55C\uBCF5 \uACF5\uBC29</title>
-<link rel="manifest" href="../../app.webmanifest">
-<link rel="icon" type="image/png" href="../../hanbok-192.png?v=a7cc42da8a0b">
-<link rel="apple-touch-icon" sizes="192x192" href="../../hanbok-192.png?v=a7cc42da8a0b">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="\uD55C\uBCF5 \uACF5\uBC29">
-</head><body>`);try{const r=await fetch(o,{cache:"no-store"});if(!r.ok)throw Error("Game unavailable");const w=await r.text(),t=w.indexOf("<!--sewing-game-v2-->"),f=w.match(/<html ([^>]+)>/)?.[1];if(!f||t<0){a('<script>location.replace("?opening=1")<\/script>');return}const g=Array.from(f.matchAll(/(data-[\w-]+)="([^"]*)"/g),i=>[i[1],i[2]]),v=JSON.stringify(g).replaceAll("<","\\u003c");a("<script>for(const [k,v] of "+v+")document.documentElement.setAttribute(k,v)<\/script>"),a(w.slice(t).replace(/<\/head>\s*<body>/,""))}catch{a(u())}finally{b.close()}}}),{headers:l})}self.addEventListener("fetch",o=>{const e=o.request;if(e.method!=="GET"||!e.url.startsWith(d))return;const b=new URL(e.url),a=b.pathname.slice(k.length);e.mode==="navigate"&&a===n&&!b.search&&e.destination==="document"?o.respondWith(C(e)):e.mode==="navigate"&&(a===n||a==="events.html")?o.respondWith(fetch(e,{cache:"no-store"}).catch(()=>new Response('<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>\uD55C\uBCF5 \uACF5\uBC29</title><body>'+u(),{headers:l}))):e.destination==="image"&&c(a)&&p[a]&&e.url===h(a)?o.respondWith(caches.match(e.url,{cacheName:s}).catch(()=>{}).then(r=>r||fetch(e))):(e.destination==="image"||e.destination==="font")&&Object.hasOwn(p,a)&&(b.searchParams.set("_art",p[a]),o.respondWith(fetch(new Request(b.href,e))))});})();
+</head><body>`);try{const r=await fetch(o,{cache:"no-store"});if(!r.ok)throw Error("Game unavailable");const w=await r.text(),t=w.indexOf("<!--sewing-game-v2-->"),f=w.match(/<html ([^>]+)>/)?.[1];if(!f||t<0){a('<script>location.replace("?opening=1")<\/script>');return}const g=Array.from(f.matchAll(/(data-[\w-]+)="([^"]*)"/g),i=>[i[1],i[2]]),v=JSON.stringify(g).replaceAll("<","\\u003c");a("<script>for(const [k,v] of "+v+")document.documentElement.setAttribute(k,v)<\/script>"),a(w.slice(t).replace(/<\/head>\s*<body>/,""))}catch{a(u())}finally{b.close()}}}),{headers:l})}self.addEventListener("fetch",o=>{const e=o.request;if(e.method!=="GET"||!e.url.startsWith(d))return;const b=new URL(e.url),a=b.pathname.slice(k.length);a==="app.webmanifest"?o.respondWith(fetch(e,{cache:"no-cache"})):e.mode==="navigate"&&a===n&&!b.search&&e.destination==="document"?o.respondWith(C(e)):e.mode==="navigate"&&(a===n||a==="events.html")?o.respondWith(fetch(e,{cache:"no-store"}).catch(()=>new Response('<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>\uD55C\uBCF5 \uACF5\uBC29</title><body>'+u(),{headers:l}))):e.destination==="image"&&c(a)&&p[a]&&e.url===h(a)?o.respondWith(caches.match(e.url,{cacheName:s}).catch(()=>{}).then(r=>r||fetch(e))):(e.destination==="image"||e.destination==="font")&&Object.hasOwn(p,a)&&(b.searchParams.set("_art",p[a]),o.respondWith(fetch(new Request(b.href,e))))});})();
